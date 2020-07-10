@@ -1,0 +1,1 @@
+A place to put documentation regarding the Student Protests in Africa site.
